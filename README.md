@@ -26,3 +26,17 @@ POST /generate
 
 Example prompt:
 "Explain Kubernetes in simple terms"
+
+## Docker Deployment
+
+Build Docker image:
+
+docker build -t llm-api .
+
+Run container:
+
+docker run -p 8000:8000 llm-api
+
+Open API:
+
+http://localhost:8000/docs
